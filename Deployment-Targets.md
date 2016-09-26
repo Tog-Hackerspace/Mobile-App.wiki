@@ -1,5 +1,3 @@
-Welcome to the Mobile-App wiki!
-
 ```javascript
 [
 	{	OS: "Android",
